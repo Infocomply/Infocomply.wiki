@@ -1,0 +1,17 @@
+<p style="text-align: justify;">Did you know that preference management is the ability to communicate with customers at the time and on the channels they prefer? Actually it is the opposite of traditional brand communication as it puts the recipient in control. Whereas consent management is a system, process or set of policies for allowing consumers and patients to determine what health information they are willing to permit their various care providers to access.</p>
+<p style="text-align: justify;">InfoComply is #1 Trusted Software platform for Information Security &amp; privacy management. ​InfoComply reduces time to compliance, <a href="https://www.infocomply.com/solutions/gdpr/">GDPR</a>, CCPA, LGPD &amp; other upcoming world's regulations, empowering consumers &amp; protecting brand reputation.</p>
+<p style="text-align: justify;">InfoComply offers <strong><a href="https://www.infocomply.com/products/consent-preferences/">Consent and Preference Management</a></strong> services with new privacy laws that require valid consent. Most privacy regulations require a valid consent from individuals for data processing or some other legal need/purpose for processing.</p>
+<p style="text-align: justify;">&ldquo;In order for processing to be lawful, personal data should be processed on the basis of the consent of the data subject concerned or another legitimate basis,&rdquo; (GDPR, Recital 40). In other words, consent is just one of the legal bases you can use to justify your collection, handling, and/or storage of people&rsquo;s personal data.</p>
+<p style="text-align: justify;">Valid Consent is the ability of the entity gathering the information to demonstrate that the individual whose data is being collected has given free and unquestionable consent for his/her information to be processed.</p>
+<p style="text-align: justify;"><a href="https://www.infocomply.com/">InfoComply</a> Consent &amp; Preference Management simplifies management of the entire consent lifecycle&mdash;from collection through withdrawal&mdash;through seamless integration into your organization&rsquo;s existing marketing and IT technologies.</p>
+<p style="text-align: justify;">InfoComply simplifies and enhances information processing, making your transformation to compliance with the new regulations a one-stop process. InfoComply software will help you:</p>
+<ul style="text-align: justify;">
+<li>Maintain an accurate and complete consent audit trail</li>
+<li>Demonstrate clear accountability</li>
+<li>Across various collection points</li>
+<li>With new and existing privacy regulations</li>
+<li>Enable users to manage their privacy preferences in accordance with the new regulations</li>
+</ul>
+<p style="text-align: justify;">Hire services of InfoComply if your organization needs help documenting data for demonstrating accountability through data processing.</p>
+<p style="text-align: justify;"><strong>About InfoComply:</strong></p>
+<p style="text-align: justify;">InfoComply is #1 Trusted Software platform for Information Security &amp; privacy management InfoComply reduces time to compliance, GDPR, CCPA, LGPD &amp; other upcoming world's regulations, empowering consumers &amp; protecting brand reputation. For more information please visit our website: <a href="https://www.infocomply.com/">https://www.infocomply.com/</a></p>
